@@ -1,0 +1,47 @@
+done Base 2026
+done Without EnergyConnect
+done Eraring retires
+done Eraring retires + 2 GW / 4 h NSW battery
+label                         Base 2026 Without EnergyConnect Eraring retires Eraring retires + 2 GW / 4 h NSW battery
+scenario                           base                no_pec    eraring_exit                             eraring_bess
+QLD_twa_price                 56.172132              56.07983       73.986919                                70.890528
+QLD_vwa_price                 67.900457             67.784157       89.785059                                85.623875
+QLD_neg_price_hrs                  2433                  2433            2317                                     2239
+NSW_twa_price                 65.243051             63.537492      111.920522                               106.934098
+NSW_vwa_price                 74.477372             72.728225      126.078125                               119.127887
+NSW_neg_price_hrs                  2026                  2095            1686                                     1294
+VIC_twa_price                 64.415215             67.040503      105.215868                               101.676025
+VIC_vwa_price                 74.084276             76.598388      119.629405                               114.654769
+VIC_neg_price_hrs                  1761                  1607            1568                                     1268
+SA_twa_price                  66.950708             70.518014      107.168218                               104.164461
+SA_vwa_price                  83.875482             86.767489      132.255888                               126.232199
+SA_neg_price_hrs                   1920                  1976            1727                                     1468
+TAS_twa_price                 90.614746             93.407972      131.668469                               125.449223
+TAS_vwa_price                  91.41318             94.295395      133.368325                               126.999117
+TAS_neg_price_hrs                    41                    42              41                                       38
+unserved_mwh                        0.0                   0.0             0.0                                      0.0
+forced_spill_mwh                    0.0                   0.0             0.0                                      0.0
+vre_curtailment_pct           12.760162             13.139016        10.47976                                 8.074736
+emissions_mt                 109.762394            109.773675      103.442614                               103.593131
+gas_twh                        3.257819              3.679344       10.455275                                 8.718204
+coal_twh                      111.09613             110.96755      100.035615                               100.992877
+QNI_binding_hrs                    5368                  5419            6585                                     6787
+QNI_rent_musd                 97.400233             80.428923      399.464877                                379.89082
+VNI_binding_hrs                    2823                  4976            2500                                     2271
+VNI_rent_musd                 69.209219            138.337771        99.53414                                77.543405
+Heywood_binding_hrs                1951                  4400            1773                                     1761
+Heywood_rent_musd             24.506665             46.676336       32.250295                                30.559775
+EnergyConnect_binding_hrs        1203.0                   NaN          1205.0                                   1170.0
+EnergyConnect_rent_musd       27.794162                   NaN       42.710585                                30.597398
+Directlink_binding_hrs             3103                  2950            4500                                     4777
+Directlink_rent_musd          14.529561             11.994275       59.765811                                56.852497
+Murraylink_binding_hrs             1738                  1924            1747                                     1585
+Murraylink_rent_musd          11.298859              15.46217       14.534267                                12.795004
+Basslink_binding_hrs               7503                  7298            7052                                     7092
+Basslink_rent_musd           209.196783            205.415489      292.294223                               254.235074
+battery_revenue_musd          330.31318            320.360889      492.328527                               745.989854
+rev_per_mw_NSW_1500_2      73768.064299          72799.478345   115166.632157                             88192.348916
+rev_per_mw_QLD_1000_2      73026.497715          72707.600195    93961.142655                              86575.87939
+rev_per_mw_SA_900_2        72660.583469          67996.387572    109266.36238                              86546.08448
+rev_per_mw_VIC_1200_2      67700.050587          64381.102357    106064.75808                             83442.863621
+rev_per_mw_NSW_2000_4               NaN                   NaN             NaN                            174551.269626
